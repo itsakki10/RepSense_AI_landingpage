@@ -1163,21 +1163,21 @@ trail2 2.5s ease-in-out infinite;
 0%{
 
 transform:
-translateX(-18px);
+translateX(-55px);
 
 }
 
 50%{
 
 transform:
-translateX(18px);
+translateX(55px);
 
 }
 
 100%{
 
 transform:
-translateX(-18px);
+translateX(-55px);
 
 }
 
@@ -1190,15 +1190,15 @@ translateX(-18px);
 
 transform:translateX(0);
 
-opacity:.1;
+opacity:.08;
 
 }
 
 50%{
 
-transform:translateX(-30px);
+transform:translateX(-90px);
 
-opacity:.25;
+opacity:.35;
 
 }
 
@@ -1206,7 +1206,7 @@ opacity:.25;
 
 transform:translateX(0);
 
-opacity:.1;
+opacity:.08;
 
 }
 
@@ -1219,15 +1219,15 @@ opacity:.1;
 
 transform:translateX(0);
 
-opacity:.1;
+opacity:.08;
 
 }
 
 50%{
 
-transform:translateX(-18px);
+transform:translateX(-55px);
 
-opacity:.15;
+opacity:.25;
 
 }
 
@@ -1235,7 +1235,7 @@ opacity:.15;
 
 transform:translateX(0);
 
-opacity:.1;
+opacity:.08;
 
 }
 
