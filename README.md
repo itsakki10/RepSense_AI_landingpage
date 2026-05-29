@@ -22,7 +22,7 @@ This repository contains the official marketing and showcase landing page for th
 
 ### Landing Page
 
-https://your-landing-page-url.vercel.app
+https://repsenseai-gym-coach.netlify.app/
 
 ### RepSense AI Application
 
